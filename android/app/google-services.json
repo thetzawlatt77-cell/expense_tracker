@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "380086317104",
+    "project_id": "freelance-expense-tracker",
+    "storage_bucket": "freelance-expense-tracker.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:380086317104:android:e56baf590219b037a3fdf5",
+        "android_client_info": {
+          "package_name": "com.cs.tzl.expense_tracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "380086317104-0fefd0gtc0hd1qtbupktc5qnus82346f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKaflt0PORZ9Fy6shNFB-jC7ntNd13SmI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "380086317104-0fefd0gtc0hd1qtbupktc5qnus82346f.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
